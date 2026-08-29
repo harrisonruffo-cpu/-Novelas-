@@ -1,0 +1,6 @@
+{
+  "name": "DocuCraft - Gestor de Google Docs",
+  "description": "Aplicação full-stack para gerenciar, editar, criar e analisar documentos do Google Docs integrado ao Drive e Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
